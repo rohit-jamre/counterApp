@@ -1,0 +1,23 @@
+.counter-container{
+    width: 500px;
+    height: 300px;
+    background-color: #f1fcf8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#para{
+    color: blue;
+}
+.Click-button{
+    color: white;
+    background-color: blue;
+    border: 0;
+    flex-direction: column;
+    width: 80px;
+    height: 30px;
+    margin: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
